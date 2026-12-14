@@ -1,0 +1,15 @@
+# Screenshots and test output — not part of the site
+shots/
+test-results/
+playwright-report/
+coverage/
+
+# Dependencies (this site has none, kept for future use)
+node_modules/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
